@@ -14,19 +14,19 @@ pip install -r requirements.txt
 
 2. Camera_Calibration/calibration.py: ToF sensor calibration, including intrinsic and extrinsic calibration.
 
-3. yolo.ipynb: YOLO-Pose model training and prediction.
-        Datasets, pose.yaml, pose_test.yaml: For model training and testing.
-        yolo8n.pt: Pre-trained YOLO v8.
-        yolo8n-pose.pt: Pre-trained YOLO-Pose v8.
-        yolo11n-pose.pt: Pre-trained YOLO-Pose v11.
-        yolo11nself.pt: self-trained YOLO-Pose v11, default loss function.
-        yolo11nloss.pt: self-trained YOLO-Pose v11, loss function for skeleton with 24 times weight.
+3. `yolo.ipynb` — YOLO-Pose model training and inference.
+   - `Datasets/`, `pose.yaml`, and `pose_test.yaml` — Data and configuration files for training and testing.
+   - `yolo8n.pt` — Pretrained YOLOv8 model.
+   - `yolo8n-pose.pt` — Pretrained YOLOv8 pose model.
+   - `yolo11n-pose.pt` — Pretrained YOLO11 pose model.
+   - `yolo11nself.pt` — YOLO11 pose model trained with the default loss settings.
+   - `yolo11nloss.pt` — YOLO11 pose model trained with a 24× weight on the skeleton loss term.
 
-4. main.py: HAR application, including online and offline modes for pre-sampled data.
+5. main.py: HAR application, including online and offline modes for pre-sampled data.
 
-5. confusion_matrix.py: Evaluation of classification.
+6. confusion_matrix.py: Evaluation of classification.
 
-6. ground_truth.py: Evaluation of key points estimation.
+7. ground_truth.py: Evaluation of key points estimation.
 
 ## Contact
 zhangboxuannick@gmail.com
