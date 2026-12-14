@@ -10,9 +10,9 @@ pip install -r requirements.txt
 ```
 
 ## Repository Structure
-1. Camera_Placement/camera_position.py: ToF sensor placement problem solving.
+1. `Camera_Placement/camera_position.py` — ToF sensor placement problem solving.
 
-2. Camera_Calibration/calibration.py: ToF sensor calibration, including intrinsic and extrinsic calibration.
+2. `Camera_Calibration/calibration.py` — ToF sensor calibration, including intrinsic and extrinsic calibration.
 
 3. `yolo.ipynb` — YOLO-Pose model training and inference.
    - `Datasets/`, `pose.yaml`, and `pose_test.yaml` — Data and configuration files for training and testing.
@@ -22,11 +22,11 @@ pip install -r requirements.txt
    - `yolo11nself.pt` — YOLO11 pose model trained with the default loss settings.
    - `yolo11nloss.pt` — YOLO11 pose model trained with a 24× weight on the skeleton loss term.
 
-5. main.py: HAR application, including online and offline modes for pre-sampled data.
+5. `main.py` — HAR application, including online and offline modes for pre-sampled data.
 
-6. confusion_matrix.py: Evaluation of classification.
+6. `confusion_matrix.py` — Evaluation of classification.
 
-7. ground_truth.py: Evaluation of key points estimation.
+7. `ground_truth.py` — Evaluation of key points estimation.
 
 ## Contact
 zhangboxuannick@gmail.com
