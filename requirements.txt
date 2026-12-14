@@ -1,0 +1,23 @@
+# Python version
+python==3.9
+
+# OpenNI 2.2
+OpenNI==2.2.0
+
+# Ultralytics YOLO
+ultralytics==8.2.48
+
+# PyTorch
+torch==2.5.0+cu118  # CUDA 11.8 compatible version
+# Make sure to select the PyTorch version that matches your CUDA version. You can find the specific version on the [PyTorch official website](https://pytorch.org/get-started/previous-versions/)。
+
+# cuDNN
+# cuDNN is not installed via pip, but as part of CUDA. Please make sure that the versions of CUDA and cuDNN are compatible.
+
+# Other libraries
+opencv-python
+open3d
+numpy
+matplotlib
+pandas
+scipy
